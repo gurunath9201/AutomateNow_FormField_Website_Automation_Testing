@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-15T14:11:45 IST" name="Default suite" finished-at="2026-06-15T14:12:50 IST" duration-ms="65616">
+    <groups>
+    </groups>
+    <test started-at="2026-06-15T14:11:45 IST" name="Default test" finished-at="2026-06-15T14:12:50 IST" duration-ms="65616">
+      <class name="tests.FormFieldsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:45 IST" name="setUp" finished-at="2026-06-15T14:11:51 IST" duration-ms="6248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:51 IST" name="initPage" finished-at="2026-06-15T14:11:51 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC01_verifyPageTitle()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:51 IST" name="TC01_verifyPageTitle" finished-at="2026-06-15T14:11:51 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_verifyPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:51 IST" name="tearDown" finished-at="2026-06-15T14:11:51 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:51 IST" name="setUp" finished-at="2026-06-15T14:11:53 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:53 IST" name="initPage" finished-at="2026-06-15T14:11:53 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC02_enterName()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:53 IST" name="TC02_enterName" finished-at="2026-06-15T14:11:55 IST" duration-ms="1782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_enterName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:55 IST" name="tearDown" finished-at="2026-06-15T14:11:55 IST" duration-ms="303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:11:55 IST" name="setUp" finished-at="2026-06-15T14:12:01 IST" duration-ms="6318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:01 IST" name="initPage" finished-at="2026-06-15T14:12:01 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC03_enterPassword()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:01 IST" name="TC03_enterPassword" finished-at="2026-06-15T14:12:02 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_enterPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:02 IST" name="tearDown" finished-at="2026-06-15T14:12:02 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:02 IST" name="setUp" finished-at="2026-06-15T14:12:07 IST" duration-ms="4982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:07 IST" name="initPage" finished-at="2026-06-15T14:12:07 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC04_selectSingleCheckbox()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:07 IST" name="TC04_selectSingleCheckbox" finished-at="2026-06-15T14:12:07 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_selectSingleCheckbox -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:07 IST" name="tearDown" finished-at="2026-06-15T14:12:07 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:07 IST" name="setUp" finished-at="2026-06-15T14:12:09 IST" duration-ms="2101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC05_selectMultipleCheckboxes()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:09 IST" name="TC05_selectMultipleCheckboxes" finished-at="2026-06-15T14:12:09 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_selectMultipleCheckboxes -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:09 IST" name="initPage" finished-at="2026-06-15T14:12:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:09 IST" name="tearDown" finished-at="2026-06-15T14:12:09 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:09 IST" name="setUp" finished-at="2026-06-15T14:12:12 IST" duration-ms="2019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:12 IST" name="initPage" finished-at="2026-06-15T14:12:12 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC06_selectAllCheckboxes()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:12 IST" name="TC06_selectAllCheckboxes" finished-at="2026-06-15T14:12:12 IST" duration-ms="439" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_selectAllCheckboxes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:12 IST" name="tearDown" finished-at="2026-06-15T14:12:12 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:12 IST" name="setUp" finished-at="2026-06-15T14:12:16 IST" duration-ms="4157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:16 IST" name="initPage" finished-at="2026-06-15T14:12:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC07_selectRedRadio()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:16 IST" name="TC07_selectRedRadio" finished-at="2026-06-15T14:12:16 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC07_selectRedRadio -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:16 IST" name="tearDown" finished-at="2026-06-15T14:12:17 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:17 IST" name="setUp" finished-at="2026-06-15T14:12:19 IST" duration-ms="2355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC08_radioMutuallyExclusive()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:19 IST" name="TC08_radioMutuallyExclusive" finished-at="2026-06-15T14:12:19 IST" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC08_radioMutuallyExclusive -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:19 IST" name="initPage" finished-at="2026-06-15T14:12:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:19 IST" name="tearDown" finished-at="2026-06-15T14:12:19 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:19 IST" name="setUp" finished-at="2026-06-15T14:12:21 IST" duration-ms="1268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:21 IST" name="initPage" finished-at="2026-06-15T14:12:21 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC09_verifyAllRadioButtons()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:21 IST" name="TC09_verifyAllRadioButtons" finished-at="2026-06-15T14:12:22 IST" duration-ms="1477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC09_verifyAllRadioButtons -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:22 IST" name="tearDown" finished-at="2026-06-15T14:12:22 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:22 IST" name="setUp" finished-at="2026-06-15T14:12:25 IST" duration-ms="2764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:25 IST" name="initPage" finished-at="2026-06-15T14:12:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC10_dropdownYes()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:25 IST" name="TC10_dropdownYes" finished-at="2026-06-15T14:12:25 IST" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC10_dropdownYes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:25 IST" name="tearDown" finished-at="2026-06-15T14:12:26 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:26 IST" name="setUp" finished-at="2026-06-15T14:12:28 IST" duration-ms="2309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC11_dropdownNo()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:28 IST" name="TC11_dropdownNo" finished-at="2026-06-15T14:12:28 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC11_dropdownNo -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:28 IST" name="initPage" finished-at="2026-06-15T14:12:28 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:28 IST" name="tearDown" finished-at="2026-06-15T14:12:28 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:28 IST" name="setUp" finished-at="2026-06-15T14:12:31 IST" duration-ms="2576" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:31 IST" name="initPage" finished-at="2026-06-15T14:12:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC12_dropdownUndecided()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:31 IST" name="TC12_dropdownUndecided" finished-at="2026-06-15T14:12:31 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC12_dropdownUndecided -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:31 IST" name="tearDown" finished-at="2026-06-15T14:12:31 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:31 IST" name="setUp" finished-at="2026-06-15T14:12:33 IST" duration-ms="1209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:33 IST" name="initPage" finished-at="2026-06-15T14:12:33 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC13_enterEmail()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:33 IST" name="TC13_enterEmail" finished-at="2026-06-15T14:12:34 IST" duration-ms="1336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC13_enterEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:34 IST" name="tearDown" finished-at="2026-06-15T14:12:34 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:34 IST" name="setUp" finished-at="2026-06-15T14:12:37 IST" duration-ms="2510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:37 IST" name="initPage" finished-at="2026-06-15T14:12:37 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC14_enterMessage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:37 IST" name="TC14_enterMessage" finished-at="2026-06-15T14:12:37 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC14_enterMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:37 IST" name="tearDown" finished-at="2026-06-15T14:12:37 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:37 IST" name="setUp" finished-at="2026-06-15T14:12:40 IST" duration-ms="2593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:40 IST" name="initPage" finished-at="2026-06-15T14:12:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC15_submitButtonVisible()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:40 IST" name="TC15_submitButtonVisible" finished-at="2026-06-15T14:12:40 IST" duration-ms="47" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_submitButtonVisible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:40 IST" name="tearDown" finished-at="2026-06-15T14:12:40 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:40 IST" name="setUp" finished-at="2026-06-15T14:12:43 IST" duration-ms="2532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC16_completeFormE2E()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:43 IST" name="TC16_completeFormE2E" finished-at="2026-06-15T14:12:44 IST" duration-ms="1540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC16_completeFormE2E -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:43 IST" name="initPage" finished-at="2026-06-15T14:12:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:44 IST" name="tearDown" finished-at="2026-06-15T14:12:44 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:44 IST" name="setUp" finished-at="2026-06-15T14:12:47 IST" duration-ms="2754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC17_emptyFormValidation()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:47 IST" name="TC17_emptyFormValidation" finished-at="2026-06-15T14:12:47 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC17_emptyFormValidation -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:47 IST" name="initPage" finished-at="2026-06-15T14:12:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:47 IST" name="tearDown" finished-at="2026-06-15T14:12:47 IST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:47 IST" name="setUp" finished-at="2026-06-15T14:12:50 IST" duration-ms="2802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:50 IST" name="initPage" finished-at="2026-06-15T14:12:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TC18_verifyPageURL()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:50 IST" name="TC18_verifyPageURL" finished-at="2026-06-15T14:12:50 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC18_verifyPageURL -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3590fc5b]" started-at="2026-06-15T14:12:50 IST" name="tearDown" finished-at="2026-06-15T14:12:50 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FormFieldsTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Form Fields Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Form Fields Tests(failed)">
+    <classes>
+      <class name="tests.FormFieldsTest">
+        <methods>
+          <include name="TC05_selectMultipleCheckboxes"/>
+          <include name="TC04_selectSingleCheckbox"/>
+          <include name="setUp"/>
+          <include name="TC03_enterPassword"/>
+          <include name="TC07_selectRedRadio"/>
+          <include name="TC17_emptyFormValidation"/>
+          <include name="initPage"/>
+          <include name="TC12_dropdownUndecided"/>
+          <include name="TC06_selectAllCheckboxes"/>
+          <include name="TC15_submitButtonVisible"/>
+          <include name="TC08_radioMutuallyExclusive"/>
+          <include name="tearDown"/>
+          <include name="TC16_completeFormE2E"/>
+          <include name="TC09_verifyAllRadioButtons"/>
+          <include name="TC02_enterName"/>
+        </methods>
+      </class> <!-- tests.FormFieldsTest -->
+    </classes>
+  </test> <!-- Form Fields Tests(failed) -->
+</suite> <!-- Failed suite [Form Fields Suite] -->
